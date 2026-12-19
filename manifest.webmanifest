@@ -1,0 +1,43 @@
+{
+ "name": "GoGym",
+ "short_name": "GoGym",
+ "description": "GoGym: your own weekly workout plan, home or gym rest timer, simple diet cost tracker, water reminders and a discipline streak.",
+ "start_url": ".",
+ "scope": ".",
+ "display": "standalone",
+ "orientation": "portrait",
+ "lang": "en",
+ "dir": "ltr",
+ "categories": [
+  "health",
+  "fitness"
+ ],
+ "background_color": "#0b0b0c",
+ "theme_color": "#0b0b0c",
+ "icons": [
+  {
+   "src": "icon-192.png",
+   "sizes": "192x192",
+   "type": "image/png",
+   "purpose": "any"
+  },
+  {
+   "src": "icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "any"
+  },
+  {
+   "src": "icon-192.png",
+   "sizes": "192x192",
+   "type": "image/png",
+   "purpose": "maskable"
+  },
+  {
+   "src": "icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "maskable"
+  }
+ ]
+}
